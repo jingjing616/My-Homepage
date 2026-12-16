@@ -10,5 +10,6 @@ slidesurl: 'http://yourwebsite.com/files/slides-optimizing-llms.pdf'
 paperurl: 'https://example.com/coai-paper'
 bibtexurl: 'http://yourwebsite.com/files/bibtex-optimizing-llms.bib'
 codeurl: 'https://github.com/jingjing616/optimizing-llms-contextual-reasoning'
+code_status: 'released'
 citation: 'John Smith, et al. (2025). "Optimizing Large Language Models for Contextual Reasoning in Multi-Task Environments." <i>Proceedings of the Conference on Artificial Intelligence (COAI 2025)</i>.'
 ---
